@@ -1,0 +1,16 @@
+[
+  {
+    "id": "usr_vkhx2ixph",
+    "username": "testuser",
+    "email": "testuser@example.com",
+    "password": "$2a$10$rakKusa6XBpxdWYOSwvm0.Y2t5lCMzM/N0MLkerfwANpCSgToE78q",
+    "createdAt": "2026-05-26T05:26:10.353Z"
+  },
+  {
+    "id": "usr_cl2gqlnn9",
+    "username": "anirudhz",
+    "email": "zalkianirudh@gmail.com",
+    "password": "$2a$10$QHBvWqsyeSZKQnt8wxXLOexFGxYeCxAqJCzSXO9AvXVZkIN0fDJvO",
+    "createdAt": "2026-05-26T05:42:47.271Z"
+  }
+]

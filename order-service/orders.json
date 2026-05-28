@@ -1,0 +1,84 @@
+[
+  {
+    "orderId": "ord_mhoq0ui1q",
+    "userId": "usr_vkhx2ixph",
+    "username": "testuser",
+    "items": [
+      {
+        "id": "prod_1",
+        "name": "Cyberpunk Mechanical Keyboard",
+        "price": 189.99,
+        "qty": 3
+      }
+    ],
+    "totalAmount": 569.97,
+    "status": "Processing",
+    "createdAt": "2026-05-26T05:34:21.063Z"
+  },
+  {
+    "orderId": "ord_9gq9v9pgt",
+    "userId": "usr_cl2gqlnn9",
+    "username": "anirudhz",
+    "items": [
+      {
+        "id": "prod_1",
+        "name": "Cyberpunk Mechanical Keyboard",
+        "price": 189.99,
+        "qty": 1
+      },
+      {
+        "id": "prod_5",
+        "name": "Aluminum 10-in-1 USB-C Dock",
+        "price": 89.99,
+        "qty": 1
+      }
+    ],
+    "totalAmount": 279.98,
+    "status": "Processing",
+    "createdAt": "2026-05-26T05:43:30.452Z"
+  },
+  {
+    "orderId": "ord_751xklirq",
+    "userId": "usr_cl2gqlnn9",
+    "username": "anirudhz",
+    "items": [
+      {
+        "id": "prod_1",
+        "name": "Cyberpunk Mechanical Keyboard",
+        "price": 189.99,
+        "qty": 1
+      },
+      {
+        "id": "prod_5",
+        "name": "Aluminum 10-in-1 USB-C Dock",
+        "price": 89.99,
+        "qty": 1
+      }
+    ],
+    "totalAmount": 279.98,
+    "status": "Processing",
+    "createdAt": "2026-05-26T06:10:01.927Z"
+  },
+  {
+    "orderId": "ord_hujmlh637",
+    "userId": "usr_cl2gqlnn9",
+    "username": "anirudhz",
+    "items": [
+      {
+        "id": "prod_1",
+        "name": "Cyberpunk Mechanical Keyboard",
+        "price": 189.99,
+        "qty": 1
+      },
+      {
+        "id": "prod_3",
+        "name": "ANC Studio Headphones",
+        "price": 299.5,
+        "qty": 1
+      }
+    ],
+    "totalAmount": 489.49,
+    "status": "Processing",
+    "createdAt": "2026-05-26T07:44:10.447Z"
+  }
+]

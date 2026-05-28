@@ -1,0 +1,42 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Cyberpunk Mechanical Keyboard",
+    "description": "Hot-swappable mechanical keyboard with custom linear switches and RGB glowing underglow.",
+    "price": 189.99,
+    "category": "Gear",
+    "stock": 45
+  },
+  {
+    "id": "prod_2",
+    "name": "Ultrawide 34\" Curved Monitor",
+    "description": "1440p resolution, 144Hz refresh rate, IPS panel designed for maximum coding workspace productivity.",
+    "price": 499.99,
+    "category": "Displays",
+    "stock": 12
+  },
+  {
+    "id": "prod_3",
+    "name": "ANC Studio Headphones",
+    "description": "Active Noise Cancelling over-ear headphones with 40-hour battery life for absolute deep work focus.",
+    "price": 299.5,
+    "category": "Audio",
+    "stock": 25
+  },
+  {
+    "id": "prod_4",
+    "name": "Ergonomic Mesh Task Chair",
+    "description": "Advanced lumbar support with highly adjustable armrests and premium breathable cooling mesh.",
+    "price": 349,
+    "category": "Furniture",
+    "stock": 8
+  },
+  {
+    "id": "prod_5",
+    "name": "Aluminum 10-in-1 USB-C Dock",
+    "description": "Dual 4K HDMI outputs, Gigabit Ethernet, SD card slot, and 100W Power Delivery pass-through.",
+    "price": 89.99,
+    "category": "Accessories",
+    "stock": 110
+  }
+]

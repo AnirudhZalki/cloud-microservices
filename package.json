@@ -1,0 +1,13 @@
+{
+  "name": "synapse-microservices-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for Synapse Microservices Web Service",
+  "private": true,
+  "scripts": {
+    "bootstrap": "npm install --prefix auth-service && npm install --prefix catalog-service && npm install --prefix order-service && npm install",
+    "local": "concurrently -n \"AUTH,CATALOG,ORDERS\" -c \"green,cyan,magenta\" \"npm start --prefix auth-service\" \"npm start --prefix catalog-service\" \"npm start --prefix order-service\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

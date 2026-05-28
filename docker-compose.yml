@@ -1,0 +1,89 @@
+version: '3.8'
+
+services:
+  # Nginx API Gateway & Static Frontend host
+  nginx-gateway:
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+    container_name: synapse-gateway
+    ports:
+      - "80:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro
+    depends_on:
+      - auth-service
+      - catalog-service-a
+      - catalog-service-b
+      - order-service
+    networks:
+      - synapse-net
+    restart: always
+
+  # Auth Microservice
+  auth-service:
+    build:
+      context: ./auth-service
+      dockerfile: Dockerfile
+    container_name: synapse-auth
+    ports:
+      - "5001:5001"
+    environment:
+      - PORT=5001
+      - JWT_SECRET=super-secret-key-change-in-production
+    volumes:
+      - auth-data:/usr/src/app
+    networks:
+      - synapse-net
+    restart: always
+
+  # Catalog Microservice - Instance A
+  catalog-service-a:
+    build:
+      context: ./catalog-service
+      dockerfile: Dockerfile
+    container_name: synapse-catalog-a
+    environment:
+      - PORT=5002
+      - INSTANCE_ID=catalog-a
+    networks:
+      - synapse-net
+    restart: always
+
+  # Catalog Microservice - Instance B (For Load Balancing replication)
+  catalog-service-b:
+    build:
+      context: ./catalog-service
+      dockerfile: Dockerfile
+    container_name: synapse-catalog-b
+    environment:
+      - PORT=5002
+      - INSTANCE_ID=catalog-b
+    networks:
+      - synapse-net
+    restart: always
+
+  # Order Microservice
+  order-service:
+    build:
+      context: ./order-service
+      dockerfile: Dockerfile
+    container_name: synapse-orders
+    ports:
+      - "5003:5003"
+    environment:
+      - PORT=5003
+      - JWT_SECRET=super-secret-key-change-in-production
+    volumes:
+      - order-data:/usr/src/app
+    networks:
+      - synapse-net
+    restart: always
+
+networks:
+  synapse-net:
+    driver: bridge
+
+volumes:
+  auth-data:
+  order-data:
